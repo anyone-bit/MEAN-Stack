@@ -1,9 +1,5 @@
 # MERN Stack Development
 
-College practicals and assignments.
+College practicals by Shiv Patel, Parul University.
 
-## Practicals
-
-- [Registration Form](./Registration%20Form/) — HTML and CSS
-
-**Author:** Shiv Patel
+- [Registration Form](./Registration%20Form/)

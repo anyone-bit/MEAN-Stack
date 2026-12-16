@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>
+      Student Registration | Parul University
+    </title>
+    <link href="style.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <header>
+      <h1>
+        Parul University
+      </h1>
+      <h2>
+        Student Registration Form
+      </h2>
+      <p>
+        Department of Computer Science &amp; Engineering
+      </p>
+    </header>
+    <main>
+      <form action="#" enctype="multipart/form-data" method="post">
+        <p class="form-note">
+          Complete your details below. Fields marked * are required.
+        </p>
+        <fieldset>
+          <legend>
+            Personal Information
+          </legend>
+          <div class="form-field">
+            <label for="name">
+              Full Name
+              *
+            </label>
+            <input autocomplete="name" id="name" name="name" pattern=".*\S.*" placeholder="Enter full name" required="" type="text"/>
+          </div>
+          <div class="form-field">
+            <label for="enrollment">
+              Enrollment Number
+              *
+            </label>
+            <input id="enrollment" name="enrollment" pattern=".*\S.*" placeholder="Enter enrollment number" required="" type="text"/>
+          </div>
+          <div class="form-field">
+            <label for="email">
+              Email
+              *
+            </label>
+            <input autocomplete="email" id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+          </div>
+          <div class="form-field">
+            <label for="mobile">
+              Mobile Number
+              *
+            </label>
+            <input autocomplete="tel" id="mobile" inputmode="numeric" maxlength="10" name="mobile" pattern="[0-9]{10}" placeholder="10-digit mobile number" required="" title="Enter exactly 10 digits" type="tel"/>
+          </div>
+          <div class="form-field">
+            <label for="dob">
+              Date of Birth
+            </label>
+            <input autocomplete="bday" id="dob" name="dob" type="date"/>
+          </div>
+          <div class="form-field full-width">
+            <fieldset class="choice-group">
+              <legend>
+                Gender
+              </legend>
+              <div class="choices">
+                <label>
+                  <input name="gender" type="radio" value="Male"/>
+                  Male
+                </label>
+                <label>
+                  <input name="gender" type="radio" value="Female"/>
+                  Female
+                </label>
+                <label>
+                  <input name="gender" type="radio" value="Other"/>
+                  Other
+                </label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="form-field full-width">
+            <label for="address">
+              Address
+            </label>
+            <textarea autocomplete="street-address" id="address" name="address" placeholder="Enter your address" rows="4"></textarea>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>
+            Academic Information
+          </legend>
+          <div class="form-field">
+            <label for="branch">
+              Branch
+              *
+            </label>
+            <select id="branch" name="branch" required="">
+              <option value="">
+                Select Branch
+              </option>
+              <option>
+                CSE
+              </option>
+              <option>
+                IT
+              </option>
+              <option>
+                ECE
+              </option>
+              <option>
+                Mechanical
+              </option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="semester">
+              Semester
+            </label>
+            <select id="semester" name="semester">
+              <option value="5">
+                5th Semester
+              </option>
+              <option selected="" value="6">
+                6th Semester
+              </option>
+              <option value="7">
+                7th Semester
+              </option>
+              <option value="8">
+                8th Semester
+              </option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="division">
+              Division
+            </label>
+            <input id="division" name="division" readonly="" type="text" value="6CSE6"/>
+          </div>
+          <div class="form-field full-width">
+            <fieldset class="choice-group">
+              <legend>
+                Technical Skills
+              </legend>
+              <div class="choices skills">
+                <label>
+                  <input name="skills" type="checkbox" value="HTML"/>
+                  HTML
+                </label>
+                <label>
+                  <input name="skills" type="checkbox" value="CSS"/>
+                  CSS
+                </label>
+                <label>
+                  <input name="skills" type="checkbox" value="JavaScript"/>
+                  JavaScript
+                </label>
+                <label>
+                  <input name="skills" type="checkbox" value="Python"/>
+                  Python
+                </label>
+                <label>
+                  <input name="skills" type="checkbox" value="Java"/>
+                  Java
+                </label>
+                <label>
+                  <input name="skills" type="checkbox" value="SQL"/>
+                  SQL
+                </label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="form-field">
+            <label for="github">
+              GitHub Profile
+            </label>
+            <input id="github" name="github" placeholder="https://github.com/username" type="url"/>
+          </div>
+          <div class="form-field">
+            <label for="resume">
+              Upload Resume (PDF)
+            </label>
+            <input accept=".pdf" id="resume" name="resume" type="file"/>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>
+            Account Information
+          </legend>
+          <div class="form-field">
+            <label for="password">
+              Password
+              *
+            </label>
+            <input autocomplete="new-password" id="password" minlength="8" name="password" placeholder="At least 8 characters" required="" type="password"/>
+          </div>
+          <div class="form-field">
+            <label for="confirm">
+              Confirm Password
+              *
+            </label>
+            <input autocomplete="new-password" id="confirm" minlength="8" name="confirm" placeholder="Re-enter password" required="" type="password"/>
+          </div>
+        </fieldset>
+        <label class="terms">
+          <input name="terms" required="" type="checkbox"/>
+          I agree to the terms and conditions.
+        </label>
+        <div class="actions">
+          <button type="submit">
+            Register
+          </button>
+          <button type="reset">
+            Reset
+          </button>
+        </div>
+        <p class="form-note">
+          Academic demo only. Do not enter real passwords or personal documents.
+        </p>
+      </form>
+    </main>
+    <footer>
+      Department of CSE | Parul University
+    </footer>
+  </body>
+</html>
